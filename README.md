@@ -22,7 +22,7 @@
 
 <!-- ⌨️ Typing text -->
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=780&lines=%F0%9F%9F%A2%20Open%20to%20remote%20Voice%20AI%20%2F%20Agents%20roles;%E2%9A%A1%201%2C000%2B%20concurrent%20AI%20interviews%20in%20production;%F0%9F%94%A7%2016%20merged%20open-source%20fixes%20%C2%B7%207%20in%20LiveKit;%F0%9F%87%AE%F0%9F%87%B3%20Making%20voice%20AI%20understand%20Hindi%20%26%20Marathi;%F0%9F%93%84%207%20papers%20rebuilt%20from%20scratch%20in%20PyTorch;%F0%9F%8F%86%209%C3%97%20hackathon%20winner" alt="Open to remote Voice AI roles; 1,000+ concurrent AI interviews; 16 merged OSS fixes; Indic speech; 7 papers rebuilt; 9x hackathon winner"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=780&lines=%F0%9F%9F%A2%20Open%20to%20remote%20Voice%20AI%20%2F%20Agents%20roles;%E2%9A%A1%201%2C000%2B%20concurrent%20AI%20interviews%20in%20production;%F0%9F%94%A7%2016%20merged%20open-source%20fixes%20%C2%B7%207%20in%20LiveKit;%F0%9F%87%AE%F0%9F%87%B3%20Making%20voice%20AI%20understand%20Hindi%20%26%20Marathi;%F0%9F%93%84%207%20papers%20rebuilt%20from%20scratch%20in%20PyTorch;%F0%9F%8F%86%209%C3%97%20hackathon%20winner" alt="Open to remote Voice AI roles; 1,000+ concurrent AI interviews; 16 merged OSS fixes; Indic speech; 7 papers rebuilt; 10x hackathon winner"/>
 </div>
 
 <!-- 🔗 Links -->
