@@ -206,7 +206,7 @@ I build **real-time voice agents**, and I keep asking one question: **why do voi
 <h3>🕒 Recently pushed</h3>
 <!-- recent_pushes starts -->
 
-_Updates automatically every day from my public repos._
+- [saathi-ai-call-guard](https://github.com/ANDROIDHASSAN/saathi-ai-call-guard) — Saathi: an AI call guard that answers unknown calls before elderly parents do… · 2026-12-05
 
 <!-- recent_pushes ends -->
 
