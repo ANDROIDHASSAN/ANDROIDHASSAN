@@ -206,7 +206,7 @@ I build **real-time voice agents**, and I keep asking one question: **why do voi
 <h3>🕒 Recently pushed</h3>
 <!-- recent_pushes starts -->
 
-- [lockin](https://github.com/ANDROIDHASSAN/lockin) — Lock your phone or laptop to one study video until the timer ends. Free AI… · 2026-12-15
+- [lockin](https://github.com/ANDROIDHASSAN/lockin) — Lock your phone or laptop to one study video until the timer ends. Free AI… · 2026-12-16
 - [linkedin-wrapped](https://github.com/ANDROIDHASSAN/linkedin-wrapped) — Your LinkedIn year as swipeable, shareable story cards. Runs 100% in your… · 2026-12-08
 - [saathi-ai-call-guard](https://github.com/ANDROIDHASSAN/saathi-ai-call-guard) — Saathi: an AI call guard that answers unknown calls before elderly parents do… · 2026-12-05
 
