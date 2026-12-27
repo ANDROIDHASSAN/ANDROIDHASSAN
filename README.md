@@ -206,11 +206,11 @@ I build **real-time voice agents**, and I keep asking one question: **why do voi
 <h3>🕒 Recently pushed</h3>
 <!-- recent_pushes starts -->
 
+- [bengalurustartups](https://github.com/ANDROIDHASSAN/bengalurustartups) — 3D map of ~2,100 companies inside Bengaluru's coworking buildings: what they… · 2026-12-27
+- [msme-solution](https://github.com/ANDROIDHASSAN/msme-solution) — Website, customer portal and CRM for an MSME subsidy consultancy (Next.js 16 +… · 2026-12-27
+- [saathi-ai-call-guard](https://github.com/ANDROIDHASSAN/saathi-ai-call-guard) — Saathi: an AI call guard that answers unknown calls before elderly parents do… · 2026-12-27
 - [lockin](https://github.com/ANDROIDHASSAN/lockin) — Lock your phone or laptop to one study video until the timer ends. Free AI… · 2026-12-22
 - [paytm-rescue](https://github.com/ANDROIDHASSAN/paytm-rescue) — Tell Paytm your money is stuck. It finds who has it, talks to them, and gets it… · 2026-12-20
-- [munim-demo](https://github.com/ANDROIDHASSAN/munim-demo) — Munim: every shop's AI munim. Voice book + UPI item matching + AI credit… · 2026-12-18
-- [linkedin-wrapped](https://github.com/ANDROIDHASSAN/linkedin-wrapped) — Your LinkedIn year as swipeable, shareable story cards. Runs 100% in your… · 2026-12-08
-- [saathi-ai-call-guard](https://github.com/ANDROIDHASSAN/saathi-ai-call-guard) — Saathi: an AI call guard that answers unknown calls before elderly parents do… · 2026-12-05
 
 <!-- recent_pushes ends -->
 
